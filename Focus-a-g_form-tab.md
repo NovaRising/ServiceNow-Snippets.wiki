@@ -9,3 +9,5 @@ The following script can be used to find the index of a tab on the g_form and fo
 		   // Bring the tab with the work notes in focus
 		   g_tabs2Sections.setActive(tab); 
 	   }
+
+Credit: [https://snowpudding.wordpress.com/2014/10/02/demystifying-form-tabs/](https://snowpudding.wordpress.com/2014/10/02/demystifying-form-tabs/)
